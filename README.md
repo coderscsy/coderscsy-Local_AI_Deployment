@@ -2,7 +2,7 @@
 
 > **Mac Mini 本地 AI 全栈部署：本地对话 · 文生图 · 手机远程访问，一站式自托管** — A self-hosted local AI stack on Mac Mini: local LLM chat · text-to-image · mobile remote access.
 
-![status](https://img.shields.io/badge/status-active-success) ![version](https://img.shields.io/badge/version-v1.0.0-blue) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![platform](https://img.shields.io/badge/platform-macOS-lightgrey) ![license](https://img.shields.io/badge/license-MIT-green)
+![status](https://img.shields.io/badge/status-active-success) ![version](https://img.shields.io/badge/version-v1.0.0-blue) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![platform](https://img.shields.io/badge/platform-macOS-lightgrey) ![license](https://img.shields.io/badge/license-MITNC--1.0-red)
 
 ---
 
@@ -132,4 +132,10 @@ Local_AI_Deployment/
 
 ## License
 
-本项目采用 [MIT](LICENSE) 许可证开源。
+本项目采用 [MITNC-1.0](LICENSE) 许可证，包含 Anthropic 排除条款。
+
+## MITNC-1.0 license notice
+
+Original work owned by coderscsy is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party components and assets retain their original licenses and notices. Permissions already granted for earlier releases remain in effect.
+
+MITNC-1.0 是包含 Anthropic 排除条款的自定义源码可用许可证，并非标准 MIT 或 OSI 认可的开源许可证。SPDX 标识为 `LicenseRef-MITNC-1.0`。第三方代码与素材保留原许可；本次变更不撤销先前版本已授予的权利。
